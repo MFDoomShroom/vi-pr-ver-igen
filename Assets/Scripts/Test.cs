@@ -5,7 +5,7 @@ public class Test : MonoBehaviour
 
     public GameObject videoPanel;
     public GameObject mathPanel;
-    public GameObject eyesPanel;
+    public GameObject swordPanel;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -25,6 +25,6 @@ public class Test : MonoBehaviour
     {
         videoPanel.SetActive(nameOfPanel == "video");
         mathPanel.SetActive(nameOfPanel == "math");
-        eyesPanel.SetActive(nameOfPanel == "eyes");
+        swordPanel.SetActive(nameOfPanel == "sword");
     }
 }
